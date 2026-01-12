@@ -1,0 +1,54 @@
+{ config, pkgs, ...}:
+
+{
+  home.username = "lucius";
+	home.homeDirectory = "/home/lucius";
+	home.stateVersion = "25.11";
+	
+	programs.bash = {
+		enable = true;
+		shellAliases = {
+			btw = "echo I use NixOS btw!";
+			nrs = "sudo nixos-rebuild switch";
+			ssm = "sudo systemctl start mysql";
+			stm = "sudo systemctl stop mysql";
+			std = "sudo systemctl stop docker";
+			ssd = "sudo systemctl start dokcer";
+		};
+
+		initExtra = ''
+			export PS1='\[\e[38;5;34m\]\u\[\e[0m\] \[\e[38;5;34m\]use Nixos btw!\[\e[0m\] \[\e[38;5;33m\]\w\[\e[0m\] \\$ '
+		'';
+	};
+
+	
+	home.packages = with pkgs; [
+		btop
+		postman
+		go
+		gopls
+		fastfetch
+		android-studio
+		brave
+	];
+
+	programs.alacritty = {
+		enable = true;
+		settings = {
+			window.opacity = 0.8;
+		};
+	};
+
+	programs.vscode = {
+		enable = true;
+		package = pkgs.vscode-fhs;
+	};
+
+	programs.git = {
+		enable = true;
+		settings.user = {
+      		name = "fzndps";
+		email = "fizonenda18@gmail.com";
+		};
+	};
+}
