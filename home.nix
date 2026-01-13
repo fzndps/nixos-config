@@ -63,6 +63,7 @@
 				name = "fzndps";	
 				email = "fizonenda18@gmail.com";
 			};
+			credential.helper = "store";
 		};
 	};
 }
