@@ -19,6 +19,10 @@
 
   # Enable networking
   networking.networkmanager.enable = true;
+  hardware.bluetooth.enable =true;
+
+  service.power-profiles-daemon.enable = true;
+  service.upower.enable  = true;
 
   nix.settings.experimental-features = ["nix-command" "flakes"];	
 
@@ -34,6 +38,9 @@
   # Enable the GNOME Desktop Environment.
   services.displayManager.gdm.enable = true;
   services.desktopManager.gnome.enable = true;
+  
+  #Niri window manager
+  programs.niri.enable = true;
 
   zramSwap = {
     enable = true;

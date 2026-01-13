@@ -7,15 +7,29 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    #niri.url = "github:YaLTeR/niri"
+
+    quickshell = {
+      url = "github:outfoxxed/quickshell";
+    };
+
+    noctalia = {
+      url = "github:noctalia-dev/noctalia-shell";
+      inputs.nixpks.follows = "nixpkgs";
+      inputs.quickshell.follows = "quickshell";
+    };
+
+    niri.url = "github:YaLTeR/niri"
   };
 
-  outputs = { self, nixpkgs, home-manager, ... }@inputs: {
+  outputs = inputs@{ self, nixpkgs, home-manager, ... }: {
     nixosConfigurations.i-use-nixos-btw = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
       modules = [ 
 	./configuration.nix
+
+	./noctalia.nix
+
         home-manager.nixosModules.home-manager 
 	{
 	  home-manager = {
