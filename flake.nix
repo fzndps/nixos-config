@@ -10,15 +10,17 @@
 
     quickshell = {
       url = "github:outfoxxed/quickshell";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     noctalia = {
       url = "github:noctalia-dev/noctalia-shell";
-      inputs.nixpks.follows = "nixpkgs";
-      inputs.quickshell.follows = "quickshell";
+      inputs.nixpkgs.follows = "nixpkgs";
+#      inputs.quickshell.follows = "quickshell";
     };
 
-    niri.url = "github:YaLTeR/niri"
+    niri.url = "github:YaLTeR/niri";
+
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {
@@ -27,8 +29,6 @@
       specialArgs = { inherit inputs; };
       modules = [ 
 	./configuration.nix
-
-	./noctalia.nix
 
         home-manager.nixosModules.home-manager 
 	{

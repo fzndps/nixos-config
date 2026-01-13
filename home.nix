@@ -1,7 +1,11 @@
-{ config, pkgs, ...}:
+{ config, pkgs, inputs, ...}:
 
 {
-  home.username = "lucius";
+	imports = [
+		inputs.noctalia.homeModules.default
+	];	
+
+	home.username = "lucius";
 	home.homeDirectory = "/home/lucius";
 	home.stateVersion = "25.11";
 	
@@ -30,7 +34,15 @@
 		fastfetch
 		android-studio
 		brave
+		
+		fuzzel
+		swaybg
+		xwayland-satellite
 	];
+
+	programs.noctalia-shell = {
+		enable = true;
+	};
 
 	programs.alacritty = {
 		enable = true;
@@ -46,9 +58,11 @@
 
 	programs.git = {
 		enable = true;
-		settings.user = {
-      		name = "fzndps";
-		email = "fizonenda18@gmail.com";
+		settings = {
+			user = {
+				name = "fzndps";	
+				email = "fizonenda18@gmail.com";
+			};
 		};
 	};
 }
