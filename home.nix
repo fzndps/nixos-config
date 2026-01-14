@@ -28,10 +28,11 @@
 	
 	home.packages = with pkgs; [
 		btop
-		postman
+        postman
+        nodejs
 		go
-		gopls
-		rust-analyzer
+        gopls
+        gotools
 		fastfetch
 		android-studio
 		brave
