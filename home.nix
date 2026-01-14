@@ -31,9 +31,14 @@
 		postman
 		go
 		gopls
+		rust-analyzer
 		fastfetch
 		android-studio
 		brave
+
+		ripgrep
+		fd
+		fzf
 		
 		fuzzel
 		swaybg
