@@ -46,7 +46,6 @@
 
         unzip
         gzip
-        tar
         gnumake
         python3
         tree-sitter
