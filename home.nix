@@ -53,15 +53,12 @@
         lua-language-server
         stylua
         lazygit
-
+        (pkgs.nerdfonts.override { fonts = [ "JetBrainsMono" ]; })
 		fuzzel
 		swaybg
 		xwayland-satellite
 	];
 
-    font.pacages = with pkgs; {
-        (nerdfonts.override { fonts = [ "JetBrainsMono" ]; })
-    };
 
 	programs.noctalia-shell = {
 		enable = true;
