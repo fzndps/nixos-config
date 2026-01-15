@@ -17,7 +17,8 @@
 			ssm = "sudo systemctl start mysql";
 			stm = "sudo systemctl stop mysql";
 			std = "sudo systemctl stop docker";
-			ssd = "sudo systemctl start dokcer";
+            ssd = "sudo systemctl start dokcer";
+            nigga = "sudo nixos-rebuild switch --flake .#i-use-nixos-btw"
 		};
 
 		initExtra = ''
