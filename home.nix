@@ -35,6 +35,7 @@
         gopls
         delve
         gotools
+        golangci-lint
 		fastfetch
 		android-studio
 		brave
@@ -42,7 +43,7 @@
         neovim
 		ripgrep
 		fd
-		fzf
+        fzf
 
         unzip
         gzip
@@ -57,6 +58,10 @@
 		swaybg
 		xwayland-satellite
 	];
+
+    font.pacages = with pkgs; {
+        (nerdfonts.override { fonts = [ "JetBrainsMono" ]; })
+    };
 
 	programs.noctalia-shell = {
 		enable = true;
