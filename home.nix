@@ -32,11 +32,13 @@
         nodejs
 		go
         gopls
+        delve
         gotools
 		fastfetch
 		android-studio
 		brave
 
+        neovim
 		ripgrep
 		fd
 		fzf
