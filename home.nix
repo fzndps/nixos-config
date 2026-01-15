@@ -43,7 +43,17 @@
 		ripgrep
 		fd
 		fzf
-		
+
+        unzip
+        gzip
+        tar
+        gnumake
+        python3
+        tree-sitter
+        lua-language-server
+        stylua
+        lazygit
+
 		fuzzel
 		swaybg
 		xwayland-satellite
