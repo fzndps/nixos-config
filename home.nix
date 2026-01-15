@@ -53,7 +53,7 @@
         lua-language-server
         stylua
         lazygit
-        (pkgs.nerdfonts.override { fonts = [ "JetBrainsMono" ]; })
+        nerd-fonts.jetbrains-mono
 		fuzzel
 		swaybg
 		xwayland-satellite
