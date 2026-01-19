@@ -33,7 +33,7 @@
         nodejs
 		go
         gopls
-        go-migrate
+        migrate
         cacert
         delve
         gotools
@@ -62,7 +62,8 @@
 	];
 
     home.sessionVariables = {
-      SSL_CERT_FILE = "/etc/ssl/certs/ca-certificates.crt"; 
+      SSL_CERT_FILE = "${pkgs.cacert}/etc/ssl/certs/ca-bundle.crt"; 
+      NIX_SSL_CERT_FILE = "${pkgs.cacert}/etc/ssl/certs/ca-bundle.crt"; 
     };
 
 	programs.noctalia-shell = {
