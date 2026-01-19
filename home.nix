@@ -34,6 +34,7 @@
 		go
         gopls
         go-migrate
+        cacert
         delve
         gotools
         golangci-lint
@@ -60,6 +61,9 @@
 		xwayland-satellite
 	];
 
+    home.sessionVariables = {
+      SSL_CERT_FILE = "/etc/ssl/certs/ca-certificates.crt"; 
+    };
 
 	programs.noctalia-shell = {
 		enable = true;
