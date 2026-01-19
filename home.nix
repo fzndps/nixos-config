@@ -33,7 +33,7 @@
         nodejs
 		go
         gopls
-        migrate
+        go-migrate
         cacert
         delve
         gotools
