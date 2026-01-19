@@ -33,6 +33,7 @@
         nodejs
 		go
         gopls
+        go-migrate
         delve
         gotools
         golangci-lint
